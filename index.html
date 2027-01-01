@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b2233">
+<title>SMART MEDICAL LIBRARY &amp; HEALTH RESEARCH INTELLIGENCE SYSTEM</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="topbar">
+  <a class="brand" href="#overview"><img src="assets/logo.svg" alt="" class="brand-logo">
+    <span class="brand-copy"><strong>SMART MEDICAL LIBRARY</strong><small>AND HEALTH RESEARCH INTELLIGENCE SYSTEM</small></span></a>
+  <div class="top-actions">
+    <span class="mode-pill" id="mode-pill"><i></i> checking…</span>
+    <button class="btn btn-ghost" id="header-signin">Sign in</button>
+    <button class="btn btn-glow" id="header-register">Create account</button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<div class="app-shell">
+  <aside class="rail" id="rail">
+    <div class="rail-label">UMBRELLA PLATFORM</div>
+    <nav aria-label="Right-side system navigation">
+      <a class="nav-link active" href="#overview" data-section="overview"><span>⌂</span>Overview</a>
+      <a class="nav-link" href="#workplaces" data-section="workplaces"><span>▦</span>All workplaces</a>
+      <a class="nav-link" href="#workspace" data-section="workspace"><span>▣</span>My workplace</a>
+      <a class="nav-link" href="#training" data-section="training"><span>◈</span>Training studio</a>
+      <a class="nav-link" href="#modules" data-section="modules"><span>▤</span>20 HRIS modules</a>
+      <a class="nav-link" href="#proposals" data-section="proposals"><span>◷</span>Proposals</a>
+      <a class="nav-link" href="#events" data-section="events"><span>◉</span>Research events</a>
+      <a class="nav-link" href="#support" data-section="support"><span>✉</span>Support centre</a>
+      <a class="nav-link" href="#library" data-section="library"><span>❏</span>Library services</a>
+      <a class="nav-link" href="#governance" data-section="governance"><span>⬡</span>Governance</a>
+    </nav>
+    <div class="rail-bottom">
+      <div class="who-card"><div class="avatar" id="who-avatar">G</div>
+        <div class="who-copy"><strong id="who-name">Guest</strong><small id="who-role">Not signed in</small></div></div>
+      <button class="rail-signout" id="rail-signout" hidden>Sign out</button>
+      <div class="rail-note"><b>ⓘ</b><p id="rail-note-text">Development prototype. Do not enter real patient data.</p></div>
+    </div>
+  </aside>
+
+  <main id="main" class="main">
+
+    <section id="overview" class="page active">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> ONE UMBRELLA · ROLE-BASED WORKPLACES</div>
+          <h1>SMART MEDICAL LIBRARY <em>&amp;</em> HEALTH RESEARCH INTELLIGENCE SYSTEM</h1>
+          <p>A connected research environment linking medical libraries, researchers, guides, universities, institutions, ethics committees and event teams — from first idea to measurable impact.</p>
+          <div class="hero-actions">
+            <button class="btn btn-light" data-go="workplaces">Explore workplaces →</button>
+            <button class="btn btn-outline" data-go="training">Training studio</button>
+          </div>
+          <div class="hero-meta"><span>RESEARCHER-CENTRED</span><b>•</b><span>FEDERATED BY DESIGN</span><b>•</b><span>LIVE ACCOUNTS</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+          <div class="core"><img src="assets/logo.svg" alt=""><strong>CONNECTED<br>KNOWLEDGE</strong></div>
+          <span class="chip c1">RESEARCHERS</span><span class="chip c2">GUIDES</span>
+          <span class="chip c3">UNIVERSITIES</span><span class="chip c4">LIBRARY</span><span class="chip c5">ETHICS</span>
+        </div>
+      </div>
+      <div class="metrics">
+        <article class="metric"><span class="m-ico teal">▦</span><div><strong>20</strong><small>Functional HRIS modules</small></div></article>
+        <article class="metric"><span class="m-ico blue">▣</span><div><strong id="m-workplaces">17</strong><small>Role-based workplaces</small></div></article>
+        <article class="metric"><span class="m-ico violet">✉</span><div><strong>6</strong><small>Researcher support channels</small></div></article>
+        <article class="metric"><span class="m-ico gold">◈</span><div><strong>3</strong><small>Development phases</small></div></article>
+      </div>
+      <div class="section-head"><div><div class="eyebrow dark">THE UMBRELLA ECOSYSTEM</div><h2>One platform. Every stage of biomedical research.</h2><p>Connected workspaces, guided processes, library expertise and institutional oversight.</p></div><span class="section-index">01 / OVERVIEW</span></div>
+      <div class="grid-3">
+        <article class="card link-card" data-go="workplaces"><span class="f-ico teal">▣</span><h3>Role-based workplaces</h3><p>Seventeen dashboards, each with responsibilities, work fields and a guided workflow.</p><span class="go">Open workplaces →</span></article>
+        <article class="card link-card" data-go="training"><span class="f-ico gold">◈</span><h3>Training &amp; Workshop Studio</h3><p>Plan sessions, upload materials directly, track participants and issue certificates.</p><span class="go">Open studio →</span></article>
+        <article class="card link-card" data-go="modules"><span class="f-ico blue">▤</span><h3>Twenty HRIS modules</h3><p>Five operational clusters covering administration, projects, ethics, library and intelligence.</p><span class="go">Browse modules →</span></article>
+      </div>
+      <div class="split">
+        <article class="panel dark"><span class="kicker">FEDERATED PRINCIPLE</span><h3>Discover centrally.<br><em>Steward locally.</em></h3><p>Institutions retain authority over their own source records. Only approved metadata is shared through documented, permission-controlled interfaces.</p><div class="tags"><span>Source ownership</span><span>Purpose limitation</span><span>Audit trail</span></div></article>
+        <article class="panel light"><span class="kicker">START HERE</span><h3>Create an account</h3><p>Register with your institutional email. The first account becomes the supervisor; all later accounts are approved before access.</p><div class="btn-row"><button class="btn btn-primary" data-open="register">Create account</button><button class="btn btn-soft" data-go="support">Open support centre</button></div></article>
+      </div>
+    </section>
+
+    <section id="workplaces" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">ROLE-BASED DIGITAL WORKPLACES</div><h1>All platforms &amp; workplaces</h1><p>Every service and organisation has a dedicated workplace, responsibilities, work fields and a guided workflow.</p></div><span class="section-index">02 / WORKPLACES</span></div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="workplace-search" type="search" placeholder="Search workplace or responsibility..." aria-label="Search workplaces"></label><span id="workplace-count"></span></div>
+      <div id="workplace-grid" class="grid-3"></div>
+      <div class="notice"><strong>Access model:</strong> selecting a workplace opens its dashboard. In live mode the supervisor assigns workplaces to verified accounts.</div>
+    </section>
+
+    <section id="workspace" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">PERSONAL / ORGANISATIONAL WORKPLACE</div><h1>My workplace</h1><p id="workspace-subtitle">Sign in to open your role dashboard.</p></div><span class="section-index">03 / MY WORKPLACE</span></div>
+      <div id="workspace-empty" class="empty"><div class="empty-sym">▣</div><h2>Your dedicated workplace starts here</h2><p>Sign in and choose a role to view its dashboard, responsibilities, work fields and step-by-step tasks.</p><button class="btn btn-primary" data-open="signin">Sign in / choose role</button></div>
+      <div id="workspace-content" hidden></div>
+    </section>
+
+    <section id="training" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">TRAINING · WORKSHOPS · CAPACITY BUILDING</div><h1>Training &amp; Workshop Studio</h1><p>Create a session, upload handouts and recordings directly, and coordinate participants end to end.</p></div><span class="section-index">04 / STUDIO</span></div>
+      <div class="studio">
+        <article class="card"><h2 class="card-title">Create a training or workshop</h2>
+          <form id="training-form" class="form">
+            <label>Title<input name="title" required placeholder="e.g. Systematic review methods workshop"></label>
+            <div class="row"><label>Type<select name="kind"><option>Training</option><option>Workshop</option><option>CME Programme</option><option>Seminar</option><option>Webinar</option></select></label><label>Mode<select name="mode"><option>In person</option><option>Online</option><option>Hybrid</option></select></label></div>
+            <div class="row"><label>Start<input name="start_at" type="datetime-local" required></label><label>End<input name="end_at" type="datetime-local"></label></div>
+            <div class="row"><label>Venue / link<input name="venue"></label><label>Capacity<input name="capacity" type="number" min="1"></label></div>
+            <label>Description<textarea name="description" rows="3"></textarea></label>
+            <button class="btn btn-primary" type="submit">Create session →</button>
+          </form>
+        </article>
+        <article class="card"><h2 class="card-title">Direct material upload</h2>
+          <p class="muted">Choose a session, then drop files or browse. PDF, Office, image, video and archive files up to 25 MB.</p>
+          <label class="field-label">Session<select id="upload-target"></select></label>
+          <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload training materials">
+            <span class="dz-ico">⇪</span><strong>Drop files here</strong><small>or click to browse · multiple files supported</small>
+            <input id="file-input" type="file" multiple hidden>
+          </div>
+          <div id="upload-progress" class="upload-progress" hidden></div>
+          <div id="material-list" class="material-list"></div>
+        </article>
+      </div>
+      <div class="section-head compact"><div><div class="eyebrow dark">CATALOGUE</div><h2>Upcoming sessions</h2></div><span class="section-index">LIVE / LOCAL RECORDS</span></div>
+      <div id="training-list" class="grid-2"></div>
+    </section>
+
+    <section id="modules" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">20 FUNCTIONAL SECTIONS · FIVE OPERATIONAL CLUSTERS</div><h1>Twenty functional modules</h1><p>The proposed HRIS model grouped into five clusters.</p></div><span class="section-index">05 / HRIS MODULES</span></div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="module-search" type="search" placeholder="Search modules..." aria-label="Search modules"></label><span id="module-count"></span></div>
+      <div id="module-clusters" class="clusters"></div>
+    </section>
+
+    <section id="proposals" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">RESEARCH PROPOSAL WORKFLOW</div><h1>Proposal monitoring &amp; tracking</h1><p>View proposal stages, current status, pending actions and timeline.</p></div><span class="section-index">06 / PROPOSALS</span></div>
+      <div class="tracker">
+        <div><div class="toolbar-row"><h2>Proposal register</h2><button class="btn btn-primary" id="new-proposal">+ New proposal</button></div>
+          <div id="proposal-form-wrap" class="card" hidden>
+            <form id="proposal-form" class="form"><label>Title<input name="title" required></label>
+              <div class="row"><label>Researcher<input name="researcher"></label><label>Institution<input name="institution"></label></div>
+              <button class="btn btn-primary" type="submit">Save proposal →</button></form></div>
+          <div id="proposal-list" class="stack-list"></div></div>
+        <aside><div class="card"><span class="kicker">TRACK BY REFERENCE</span><h3>Find a proposal</h3>
+          <form id="proposal-track-form" class="form"><input id="proposal-track-id" placeholder="e.g. HRIS-PR-1001"><button class="btn btn-primary btn-wide" type="submit">Track proposal</button></form>
+          <div id="proposal-track-result" class="mini" hidden></div></div></aside>
+      </div>
+    </section>
+
+    <section id="events" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">CENTRALIZED MEDICAL RESEARCH EVENT MANAGEMENT SYSTEM</div><h1>Medical research events</h1><p>Plan, publish and coordinate conferences, CME programmes, seminars and workshops.</p></div><span class="section-index">07 / CMREMS</span></div>
+      <div class="kpi-row">
+        <article><span>◷</span><div><strong id="kpi-events">0</strong><small>Events</small></div></article>
+        <article><span>◈</span><div><strong id="kpi-train">0</strong><small>Training sessions</small></div></article>
+        <article><span>♙</span><div><strong id="kpi-users">0</strong><small>Accounts</small></div></article>
+        <article><span>✓</span><div><strong id="kpi-records">0</strong><small>Work records</small></div></article>
+      </div>
+      <div class="grid-2">
+        <article class="card"><h2 class="card-title">Publish an event</h2>
+          <form id="event-form" class="form">
+            <label>Event title<input name="title" required></label>
+            <div class="row"><label>Event type<select name="type"><option>Medical Conference</option><option>CME Programme</option><option>Workshop</option><option>Seminar</option><option>Symposium</option></select></label><label>Institution<input name="institution"></label></div>
+            <div class="row"><label>Start<input name="start_at" type="datetime-local" required></label><label>End<input name="end_at" type="datetime-local"></label></div>
+            <div class="row"><label>Venue / link<input name="venue"></label><label>Capacity<input name="capacity" type="number" min="1"></label></div>
+            <button class="btn btn-primary" type="submit">Publish event →</button></form>
+        </article>
+        <article class="card"><h2 class="card-title">Event directory</h2><div id="event-list" class="stack-list"></div></article>
+      </div>
+    </section>
+
+    <section id="support" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">RESEARCHER SERVICE DESK</div><h1>Researcher support centre</h1><p>Apply for services, ask for help, submit suggestions and track requests.</p></div><span class="section-index">08 / SUPPORT</span></div>
+      <div class="support-grid">
+        <form id="support-form" class="card form"><h2 class="card-title">Submit a support request</h2>
+          <div class="row"><label>Request type<select name="request_type" required><option value="">Select</option><option>Service application</option><option>Research assistance</option><option>Suggestion</option><option>Complaint</option><option>Technical support</option><option>Training request</option></select></label><label>Priority<select name="priority"><option>Normal</option><option>High</option><option>Urgent</option></select></label></div>
+          <label>Service / subject<select name="service" required><option value="">Select a service</option><option>Literature search and database guidance</option><option>Systematic / scoping review support</option><option>Reference and citation management</option><option>Research methodology / biostatistics referral</option><option>Research proposal preparation support</option><option>Funding opportunity information</option><option>Ethics and regulatory information support</option><option>Research data management</option><option>Publication and journal selection guidance</option><option>Bibliometrics and research impact</option><option>Institutional repository / open access</option><option>Research training / capacity building</option></select></label>
+          <div class="row"><label>Name<input name="name" required></label><label>Institution<input name="institution"></label></div>
+          <label>Official email<input name="email" type="email" required></label>
+          <label>Details<textarea name="details" rows="4" required></textarea></label>
+          <button class="btn btn-primary btn-wide" type="submit">Submit request →</button></form>
+        <div class="card"><h2 class="card-title">Recent requests</h2><div id="ticket-list" class="stack-list"></div></div>
+      </div>
+    </section>
+
+    <section id="library" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">MEDICAL LIBRARY AS A RESEARCH PARTNER</div><h1>Library research services</h1><p>Discovery, evidence synthesis, research data, scholarly communication and impact.</p></div><span class="section-index">09 / LIBRARY</span></div>
+      <div class="callout"><div class="emblem"><img src="assets/logo.svg" alt=""></div><div><span class="kicker">BEYOND BOOKS AND JOURNALS</span><h2>The medical library supports the complete research lifecycle.</h2><p>Librarians and information specialists help researchers find, evaluate, organise, manage and disseminate reliable scholarly information.</p></div></div>
+      <div class="grid-3" id="library-grid"></div>
+    </section>
+
+    <section id="governance" class="page">
+      <div class="page-title"><div><div class="eyebrow dark">TRUST, ACCOUNTABILITY &amp; STEWARDSHIP</div><h1>Governance &amp; security</h1><p>Separate institutional responsibilities, data access classes and approval authorities.</p></div><span class="section-index">10 / GOVERNANCE</span></div>
+      <div class="grid-2">
+        <article class="card"><b class="num">01</b><h3>Public metadata</h3><p>Approved institution profiles, public researcher profiles, publication metadata and public project descriptions.</p><span class="access public">PUBLIC / DISCOVERABLE</span></article>
+        <article class="card"><b class="num">02</b><h3>Restricted institutional records</h3><p>Internal milestones, non-public contact details and restricted collaboration workspaces.</p><span class="access restricted">AUTHORISED ACCESS</span></article>
+        <article class="card"><b class="num">03</b><h3>Confidential research administration</h3><p>Unpublished proposals, sensitive grant information and ethics submission metadata.</p><span class="access confidential">STRICTLY CONTROLLED</span></article>
+        <article class="card danger"><b class="num">04</b><h3>Sensitive health information</h3><p>Identifiable patient records are not placed in the common repository by default.</p><span class="access sensitive">NOT STORED BY DEFAULT</span></article>
+      </div>
+    </section>
+
+    <footer class="footer"><div><strong>SMART MEDICAL LIBRARY &amp; HEALTH RESEARCH INTELLIGENCE SYSTEM</strong><small>Version 3.1 · Cloudflare Workers + D1 + R2</small></div><div>Prototype · not a government notification</div></footer>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="auth-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <button class="modal-close" id="auth-close" aria-label="Close">×</button>
+    <img src="assets/logo.svg" alt="" class="modal-logo">
+    <h2 id="auth-title">Sign in</h2>
+    <p class="modal-intro" id="auth-intro">Use your institutional email and password.</p>
+    <div class="tabs" id="auth-tabs"><button class="tab active" data-mode="signin">Sign in</button><button class="tab" data-mode="register">Create account</button></div>
+    <form id="auth-form" class="form">
+      <div id="register-fields" hidden>
+        <label>Full name<input name="name" placeholder="Dr A. Researcher"></label>
+        <div class="row"><label>Institution<input name="institution" placeholder="Medical college / university"></label>
+        <label>Workplace<select name="workplace" id="register-workplace"></select></label></div>
+      </div>
+      <label>Email<input name="email" type="email" required placeholder="name@institution.org"></label>
+      <label>Password<input name="password" type="password" required minlength="8" placeholder="Minimum 8 characters"></label>
+      <button class="btn btn-primary btn-wide" type="submit" id="auth-submit">Sign in</button>
+      <p class="modal-note" id="auth-note"></p>
+    </form>
+    <div id="demo-picker" hidden>
+      <p class="modal-intro">Offline demo — pick a workplace to preview its dashboard.</p>
+      <select id="demo-workplace" class="demo-select"></select>
+      <button class="btn btn-primary btn-wide" id="demo-enter">Enter workplace</button>
+    </div>
+  </div>
+</div>
+<div class="toast-wrap" id="toasts" aria-live="polite"></div>
+</body>
+</html>
