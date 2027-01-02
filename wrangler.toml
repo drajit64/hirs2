@@ -18,7 +18,7 @@ database_id = "d9f8e541-4900-4fe3-b2ca-3148fc2728e4"
 [vars]
 ENVIRONMENT = "production"
 # Public Supabase project URL — safe to keep in this file.
-SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co"
+SUPABASE_URL = "https://oudecpjbmhhhzrbjebis.supabase.co"
 # Storage bucket name. Create it in Supabase as a PRIVATE bucket.
 SUPABASE_BUCKET = "sml-documents"
 
