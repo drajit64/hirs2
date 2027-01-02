@@ -12,8 +12,8 @@ run_worker_first = true
 
 [[d1_databases]]
 binding = "DB"
-database_name = "smart-medical-library-db"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+database_name = "smart-medical-library"
+database_id = "d9f8e541-4900-4fe3-b2ca-3148fc2728e4"
 
 [vars]
 ENVIRONMENT = "production"
