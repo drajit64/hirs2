@@ -884,17 +884,49 @@ function renderStatic() {
       <p>Delivered by medical librarians and information specialists with qualified professional oversight.</p></article>`).join('');
 }
 
+
 /* ---------------------------------------------------------
    BOOT
    --------------------------------------------------------- */
+
+async function loadPrivateData() {
+  if (!Store.user || Store.mode !== 'live') return;
+
+  const results = await Promise.allSettled([
+    renderTrainings(),
+    renderProposals(),
+    renderTickets(),
+    renderEvents()
+  ]);
+
+  results.forEach((result) => {
+    if (result.status === 'rejected') {
+      console.error('Module loading failed:', result.reason);
+    }
+  });
+}
+
 (async function init() {
   loadDemo();
+
   await Backend.detect();
+
   renderStatic();
   renderWorkplaces();
   bind();
+
   await refreshSession();
-  await Promise.all([renderTrainings(), renderProposals(), renderTickets(), renderEvents()]);
-  $('#kpi-users').textContent = Store.mode === 'live' ? '…' : '1';
-  $('#kpi-records').textContent = Object.values(Store.records).reduce((n, l) => n + l.length, 0);
+
+  if (Store.user) {
+    await loadPrivateData();
+  }
+
+  $('#kpi-users').textContent =
+    Store.mode === 'live' ? '…' : '1';
+
+  $('#kpi-records').textContent =
+    Object.values(Store.records)
+      .reduce((n, l) => n + l.length, 0);
 })();
+
+
