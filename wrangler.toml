@@ -1,0 +1,33 @@
+# SMART MEDICAL LIBRARY & HRIS — v3.2
+# Cloudflare Worker + static assets + D1.  NO R2 (uploads go to Supabase Storage).
+
+name = "hirs2"
+main = "worker/index.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smart-medical-library-db"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+
+[vars]
+ENVIRONMENT = "production"
+# Public Supabase project URL — safe to keep in this file.
+SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co"
+# Storage bucket name. Create it in Supabase as a PRIVATE bucket.
+SUPABASE_BUCKET = "sml-documents"
+
+# ---------------------------------------------------------------------------
+# SECRET — never put this in wrangler.toml, never commit it, never paste it in
+# chat.  Set it once from your terminal:
+#
+#     wrangler secret put SUPABASE_SERVICE_KEY
+#
+# then paste the value when prompted (Supabase dashboard -> Project Settings ->
+# API -> service_role key).
+# ---------------------------------------------------------------------------
