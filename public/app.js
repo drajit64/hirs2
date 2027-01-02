@@ -787,7 +787,11 @@ function bind() {
       toast(res.message || 'Signed in');
       closeAuth();
       await refreshSession();
-      go('workspace');
+      if (Store.user) {
+      await loadPrivateData();
+}
+
+go('workspace');
     } catch (e) { toast(e.message, 'err'); }
     btn.disabled = false;
   });
